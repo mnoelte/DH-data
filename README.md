@@ -1,3 +1,14 @@
+### Material for "Python Introduction for theComputational Literary Studies"
+
+#### Please download
+- [python_for_literary_studies_basics.ipynb](python_for_literary_studies_basics.ipynb)
+- [the-first-of-the-three-spirits.txt](the-first-of-the-three-spirits.txt)
+- [Activity_NLP-with-NLTK.ipynb](Activity_NLP-with-NLTK.ipynb)
+- [python_introduction_2026-10-01.ipynb](python_introduction_2026-10-01.ipynb)
+
+
+___________________________
+
 ### Material for Digital Humanities Activities, like workshops, 'Research Data Days' and 'Data Train Courses'
 
 #### Data Train Course "Preparation and processing of textual data - AI-assisted application of Digital Humanities tools". Please download
