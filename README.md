@@ -1,4 +1,4 @@
-### Material for "Python Introduction for theComputational Literary Studies"
+### Material for "Python Introduction for the Computational Literary Studies"
 
 #### Please download
 - [python_for_literary_studies_basics.ipynb](python_for_literary_studies_basics.ipynb)
